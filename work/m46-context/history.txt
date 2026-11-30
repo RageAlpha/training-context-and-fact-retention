@@ -1,0 +1,51 @@
+Downloaded rows 24568 eligible curves 1331
+== seq
+  128->256 pairs   8 loss -0.1444 lower in 7/8 kept +0.0031
+  256->1024 pairs  12 loss -0.1678 lower in 11/12 kept -0.0345
+  256->384 pairs   3 loss +0.0033 lower in 1/3 kept -0.0228
+  256->512 pairs   6 loss -0.0058 lower in 4/6 kept -0.0025
+  32->64 pairs   6 loss -0.1660 lower in 6/6 kept +0.0129
+  384->512 pairs   3 loss +0.0043 lower in 1/3 kept +0.0102
+  512->1024 pairs   8 loss -0.0592 lower in 8/8 kept -0.0194
+  64->128 pairs   8 loss -0.1003 lower in 7/8 kept -0.0086
+  64->256 pairs   6 loss -0.1837 lower in 6/6 kept -0.0096
+== fit on random half A->B: train 469, test 482
+  frozen end_z2 (0 new)              n= 482 rmse 0.0475 bias +0.0030
+  S*(B/64)^-a (1 new)                n= 482 rmse 0.0422 bias +0.0072
+      params [0.239]
+  S*(B/64)^-a*(T/64)^c (2 new)       n= 482 rmse 0.0416 bias -0.0019
+      params [0.181, 0.149]
+  S*noise(B), noise=(1+Bn/B)/(1+Bn/64) (2) n= 482 rmse 0.0395 bias +0.0012
+      params [0.994, 3.335]
+  noise(B, Bn grows with width) + seq (4) n= 482 rmse 0.0414 bias -0.0018
+      params [0.208, 7.144, -0.304, 0.145]
+== fit on batch<=64 -> batch>64: train 639, test 312
+  frozen end_z2 (0 new)              n= 312 rmse 0.0457 bias -0.0154
+  S*(B/64)^-a (1 new)                n= 312 rmse 0.0739 bias +0.0384
+      params [0.438]
+  S*(B/64)^-a*(T/64)^c (2 new)       n= 312 rmse 0.0486 bias +0.0192
+      params [0.309, 0.069]
+  S*noise(B), noise=(1+Bn/B)/(1+Bn/64) (2) n= 312 rmse 0.0739 bias +0.0384
+      params [0.438, 18.709]
+  noise(B, Bn grows with width) + seq (4) n= 312 rmse 0.0420 bias +0.0138
+      params [0.374, 5.522, -1.551, 0.065]
+== fit on seq<=256 -> seq>256: train 818, test 133
+  frozen end_z2 (0 new)              n= 133 rmse 0.0922 bias +0.0579
+  S*(B/64)^-a (1 new)                n= 133 rmse 0.0781 bias +0.0374
+      params [0.174]
+  S*(B/64)^-a*(T/64)^c (2 new)       n= 133 rmse 0.0648 bias +0.0147
+      params [0.173, 0.06]
+  S*noise(B), noise=(1+Bn/B)/(1+Bn/64) (2) n= 133 rmse 0.0713 bias +0.0151
+      params [0.988, 3.203]
+  noise(B, Bn grows with width) + seq (4) n= 133 rmse 0.0685 bias +0.0092
+      params [0.882, 3.35, -0.132, 0.017]
+== fit on width<=128 -> width>128: train 802, test 149
+  frozen end_z2 (0 new)              n= 149 rmse 0.0970 bias +0.0215
+  S*(B/64)^-a (1 new)                n= 149 rmse 0.0804 bias +0.0289
+      params [0.224]
+  S*(B/64)^-a*(T/64)^c (2 new)       n= 149 rmse 0.0726 bias +0.0007
+      params [0.188, 0.128]
+  S*noise(B), noise=(1+Bn/B)/(1+Bn/64) (2) n= 149 rmse 0.0751 bias +0.0104
+      params [0.875, 3.521]
+  noise(B, Bn grows with width) + seq (4) n= 149 rmse 0.0744 bias -0.0091
+      params [0.31, 4.12, -1.021, 0.114]

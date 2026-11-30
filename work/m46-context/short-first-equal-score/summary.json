@@ -1,0 +1,1848 @@
+{
+  "primary": {
+    "arms": {
+      "0.0005-64": {
+        "step": {
+          "n": 1,
+          "mean": 105.16666666666704,
+          "ci": null,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 1,
+          "mean": 62.97101449275346,
+          "ci": null,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 1,
+          "mean": 3.972025,
+          "ci": null,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 1,
+          "mean": 4.0069,
+          "ci": null,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 1,
+          "mean": 62.608695652173914,
+          "ci": null,
+          "positive": 1,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.0005-256": {
+        "step": {
+          "n": 8,
+          "mean": 43.71957001312133,
+          "ci": [
+            38.42144095628101,
+            49.017699069961644
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 89.92387153522257,
+          "ci": [
+            87.42952663176725,
+            92.4182164386779
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.968722929115322,
+          "ci": [
+            3.95272949782634,
+            3.9847163604043043
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.9985625000000002,
+          "ci": [
+            3.979970910348008,
+            4.017154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 89.35191250870298,
+          "ci": [
+            86.21037681918361,
+            92.49344819822235
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-64": {
+        "step": {
+          "n": 4,
+          "mean": 81.82009109311741,
+          "ci": [
+            54.0161947660596,
+            109.62398742017523
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 4,
+          "mean": 37.6141506043536,
+          "ci": [
+            22.78011310082114,
+            52.448188107886054
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 4,
+          "mean": 3.96435917257085,
+          "ci": [
+            3.9294340314249934,
+            3.9992843137167067
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 4,
+          "mean": 3.999175,
+          "ci": [
+            3.9648765119142326,
+            4.033473488085768
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 4,
+          "mean": 37.164855072463766,
+          "ci": [
+            22.937744731833767,
+            51.391965413093764
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-256": {
+        "step": {
+          "n": 8,
+          "mean": 26.41401120679247,
+          "ci": [
+            23.160549797199046,
+            29.667472616385894
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 84.49070722864124,
+          "ci": [
+            81.46380873054751,
+            87.51760572673497
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.968212677473483,
+          "ci": [
+            3.951153341277552,
+            3.9852720136694137
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.9985625000000002,
+          "ci": [
+            3.979970910348008,
+            4.017154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 83.83016437469081,
+          "ci": [
+            80.1625606879646,
+            87.49776806141702
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-64": {
+        "step": {
+          "n": 4,
+          "mean": 70.98793917579178,
+          "ci": [
+            14.472225239811259,
+            127.50365311177231
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 4,
+          "mean": 16.01525971681294,
+          "ci": [
+            -0.17477040395535326,
+            32.20528983758123
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 4,
+          "mean": 3.9709834745360078,
+          "ci": [
+            3.9422928542687377,
+            3.999674094803278
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 4,
+          "mean": 3.999175,
+          "ci": [
+            3.9648765119142326,
+            4.033473488085768
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 4,
+          "mean": 15.027820910973084,
+          "ci": [
+            -0.4098355620097429,
+            30.46547738395591
+          ],
+          "positive": 4,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-256": {
+        "step": {
+          "n": 8,
+          "mean": 17.48259715973716,
+          "ci": [
+            15.017685035808562,
+            19.94750928366576
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 75.98489378527415,
+          "ci": [
+            69.67107153963308,
+            82.29871603091523
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.966334301140835,
+          "ci": [
+            3.949238183592725,
+            3.9834304186889455
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.9985625000000002,
+          "ci": [
+            3.979970910348008,
+            4.017154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 74.76128952699298,
+          "ci": [
+            68.44299492700851,
+            81.07958412697745
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "complete_seeds": [
+      402
+    ],
+    "retention_long_minus_short": {
+      "n": 1,
+      "mean": 33.08133313302975,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.0005": {
+      "n": 1,
+      "mean": 22.611846250787814,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.001": {
+      "n": 1,
+      "mean": 32.04347826087004,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.002": {
+      "n": 1,
+      "mean": 44.5886748874314,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_low_minus_high": {
+      "n": 1,
+      "mean": 23.541454893413224,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_long_minus_short": {
+      "n": 1,
+      "mean": 32.46376811594203,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.0005": {
+      "n": 1,
+      "mean": 22.608695652173914,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.001": {
+      "n": 1,
+      "mean": 31.30434782608696,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.002": {
+      "n": 1,
+      "mean": 43.47826086956522,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_low_minus_high": {
+      "n": 1,
+      "mean": 25.217391304347828,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "step_long_minus_short": {
+      "n": 1,
+      "mean": -47.78806863222312,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    },
+    "step_window_at_0.0005": {
+      "n": 1,
+      "mean": -70.00724637681196,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    },
+    "step_window_at_0.001": {
+      "n": 1,
+      "mean": -42.85000000000055,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    },
+    "step_window_at_0.002": {
+      "n": 1,
+      "mean": -30.506959519856853,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    },
+    "step_low_minus_high": {
+      "n": 1,
+      "mean": 41.9043281162384,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_long_minus_short": {
+      "n": 1,
+      "mean": 0.019828330410785504,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_window_at_0.0005": {
+      "n": 1,
+      "mean": 0.010737318840579935,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_window_at_0.001": {
+      "n": 1,
+      "mean": 0.02159750000000038,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_window_at_0.002": {
+      "n": 1,
+      "mean": 0.027150172391776195,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_low_minus_high": {
+      "n": 1,
+      "mean": -0.004030207263403307,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    },
+    "web_long_minus_short": {
+      "n": 1,
+      "mean": 0.0,
+      "ci": null,
+      "positive": 0,
+      "negative": 0,
+      "ties": 1
+    },
+    "web_window_at_0.0005": {
+      "n": 1,
+      "mean": 0.0,
+      "ci": null,
+      "positive": 0,
+      "negative": 0,
+      "ties": 1
+    },
+    "web_window_at_0.001": {
+      "n": 1,
+      "mean": 0.0,
+      "ci": null,
+      "positive": 0,
+      "negative": 0,
+      "ties": 1
+    },
+    "web_window_at_0.002": {
+      "n": 1,
+      "mean": 0.0,
+      "ci": null,
+      "positive": 0,
+      "negative": 0,
+      "ties": 1
+    },
+    "web_low_minus_high": {
+      "n": 1,
+      "mean": 0.0,
+      "ci": null,
+      "positive": 0,
+      "negative": 0,
+      "ties": 1
+    },
+    "audit_range": {
+      "n": 1,
+      "mean": 0.027150172391776195,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    }
+  },
+  "secondary": {
+    "arms": {
+      "0.0005-64": {
+        "step": {
+          "n": 8,
+          "mean": 40.11033049796209,
+          "ci": [
+            31.967091356603614,
+            48.25356963932056
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 89.95893191046305,
+          "ci": [
+            87.14246223973878,
+            92.77540158118732
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.043217713095871,
+          "ci": [
+            4.027321386051841,
+            4.0591140401399
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 89.93091211535115,
+          "ci": [
+            87.1525046682275,
+            92.7093195624748
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.0005-256": {
+        "step": {
+          "n": 8,
+          "mean": 18.693057525195176,
+          "ci": [
+            16.812037162152805,
+            20.574077888237547
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 94.36121017437667,
+          "ci": [
+            92.39198988067072,
+            96.33043046808261
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.048142941353429,
+          "ci": [
+            4.033227255397282,
+            4.063058627309577
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 94.31100937116382,
+          "ci": [
+            92.32552562357533,
+            96.29649311875231
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-64": {
+        "step": {
+          "n": 8,
+          "mean": 26.677918934619413,
+          "ci": [
+            21.423064000510067,
+            31.93277386872876
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 84.89986880845154,
+          "ci": [
+            81.94248145060249,
+            87.8572561663006
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.043706363670184,
+          "ci": [
+            4.026802874338747,
+            4.060609853001621
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 84.18821279990931,
+          "ci": [
+            81.27560430298927,
+            87.10082129682935
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-256": {
+        "step": {
+          "n": 8,
+          "mean": 11.671855227150308,
+          "ci": [
+            10.347537039967627,
+            12.99617341433299
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 92.21487266663752,
+          "ci": [
+            89.47386612854854,
+            94.9558792047265
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.0488137501814245,
+          "ci": [
+            4.034351915148222,
+            4.063275585214627
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 91.37335001213837,
+          "ci": [
+            88.6033245539681,
+            94.14337547030865
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-64": {
+        "step": {
+          "n": 8,
+          "mean": 20.54561261519745,
+          "ci": [
+            16.16780609802244,
+            24.92341913237246
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 68.65258780543098,
+          "ci": [
+            63.37942753420027,
+            73.92574807666169
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.04468646947294,
+          "ci": [
+            4.027706739232754,
+            4.061666199713126
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 66.9591291980432,
+          "ci": [
+            60.935785840915536,
+            72.98247255517087
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-256": {
+        "step": {
+          "n": 8,
+          "mean": 7.704233466166643,
+          "ci": [
+            6.680188280212725,
+            8.728278652120562
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 88.01700052849672,
+          "ci": [
+            84.05073687196054,
+            91.98326418503291
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 4.049403792932451,
+          "ci": [
+            4.035129737899122,
+            4.0636778479657805
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.0785625,
+          "ci": [
+            4.0599709103480075,
+            4.097154089651993
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 87.00560625137416,
+          "ci": [
+            82.8080998232267,
+            91.20311267952162
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "complete_seeds": [
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408
+    ],
+    "retention_long_minus_short": {
+      "n": 8,
+      "mean": 10.360564948388445,
+      "ci": [
+        7.845843281331973,
+        12.875286615444917
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.0005": {
+      "n": 8,
+      "mean": 4.402278263913621,
+      "ci": [
+        2.1956587479694307,
+        6.608897779857811
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.001": {
+      "n": 8,
+      "mean": 7.315003858185962,
+      "ci": [
+        5.458705111554454,
+        9.17130260481747
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_window_at_0.002": {
+      "n": 8,
+      "mean": 19.36441272306575,
+      "ci": [
+        13.041990060395637,
+        25.686835385735865
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_low_minus_high": {
+      "n": 8,
+      "mean": 13.825276875456002,
+      "ci": [
+        11.229990813634691,
+        16.420562937277314
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_long_minus_short": {
+      "n": 8,
+      "mean": 10.537237173790896,
+      "ci": [
+        7.8709492767269715,
+        13.20352507085482
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.0005": {
+      "n": 8,
+      "mean": 4.380097255812675,
+      "ci": [
+        2.1085281848336574,
+        6.651666326791693
+      ],
+      "positive": 7,
+      "negative": 0,
+      "ties": 1
+    },
+    "actual_retention_window_at_0.001": {
+      "n": 8,
+      "mean": 7.185137212229062,
+      "ci": [
+        5.254980097567453,
+        9.11529432689067
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.002": {
+      "n": 8,
+      "mean": 20.04647705333095,
+      "ci": [
+        13.882629787711613,
+        26.210324318950285
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_low_minus_high": {
+      "n": 8,
+      "mean": 15.138593018548802,
+      "ci": [
+        11.769390648405924,
+        18.50779538869168
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "step_long_minus_short": {
+      "n": 8,
+      "mean": -16.421571943088942,
+      "ci": [
+        -22.237709422202844,
+        -10.60543446397504
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "step_window_at_0.0005": {
+      "n": 8,
+      "mean": -21.417272972766913,
+      "ci": [
+        -29.413412583395637,
+        -13.421133362138189
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "step_window_at_0.001": {
+      "n": 8,
+      "mean": -15.006063707469105,
+      "ci": [
+        -20.229975770458935,
+        -9.782151644479274
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "step_window_at_0.002": {
+      "n": 8,
+      "mean": -12.841379149030804,
+      "ci": [
+        -17.254660405457543,
+        -8.428097892604066
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "step_low_minus_high": {
+      "n": 8,
+      "mean": 15.276770970896587,
+      "ci": [
+        12.92265732202435,
+        17.630884619768825
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_web_long_minus_short": {
+      "n": 8,
+      "mean": 0.004916646076103463,
+      "ci": [
+        -0.002137012347470613,
+        0.01197030449967754
+      ],
+      "positive": 6,
+      "negative": 2,
+      "ties": 0
+    },
+    "audit_web_window_at_0.0005": {
+      "n": 8,
+      "mean": 0.004925228257558478,
+      "ci": [
+        -0.001470171840518353,
+        0.011320628355635309
+      ],
+      "positive": 6,
+      "negative": 2,
+      "ties": 0
+    },
+    "audit_web_window_at_0.001": {
+      "n": 8,
+      "mean": 0.00510738651124043,
+      "ci": [
+        -0.001973710897434754,
+        0.012188483919915616
+      ],
+      "positive": 6,
+      "negative": 2,
+      "ties": 0
+    },
+    "audit_web_window_at_0.002": {
+      "n": 8,
+      "mean": 0.00471732345951148,
+      "ci": [
+        -0.0036648990152827726,
+        0.013099545934305732
+      ],
+      "positive": 5,
+      "negative": 3,
+      "ties": 0
+    },
+    "audit_web_low_minus_high": {
+      "n": 8,
+      "mean": -0.0013648039780455035,
+      "ci": [
+        -0.00575171419953237,
+        0.0030221062434413627
+      ],
+      "positive": 3,
+      "negative": 5,
+      "ties": 0
+    },
+    "web_long_minus_short": {
+      "n": 8,
+      "mean": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "web_window_at_0.0005": {
+      "n": 8,
+      "mean": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "web_window_at_0.001": {
+      "n": 8,
+      "mean": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "web_window_at_0.002": {
+      "n": 8,
+      "mean": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "web_low_minus_high": {
+      "n": 8,
+      "mean": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "audit_range": {
+      "n": 8,
+      "mean": 0.011824514829748223,
+      "ci": [
+        0.00540482998741405,
+        0.018244199672082396
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    }
+  },
+  "fixed128": {
+    "arms": {
+      "0.0005-64": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 53.922105600368276,
+          "ci": [
+            48.6088230885716,
+            59.235388112164955
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.978925,
+          "ci": [
+            3.9545713073261255,
+            4.003278692673875
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.015925,
+          "ci": [
+            3.9922837089345085,
+            4.039566291065492
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 53.922105600368276,
+          "ci": [
+            48.6088230885716,
+            59.235388112164955
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.0005-256": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 57.609566236556184,
+          "ci": [
+            51.66386969761958,
+            63.555262775492785
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.82305,
+          "ci": [
+            3.8048249082645715,
+            3.841275091735428
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.8603375,
+          "ci": [
+            3.841434290355829,
+            3.879240709644171
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 57.609566236556184,
+          "ci": [
+            51.66386969761958,
+            63.555262775492785
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-64": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 18.386456071703403,
+          "ci": [
+            15.378456376109579,
+            21.394455767297227
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.9639125,
+          "ci": [
+            3.9361084989947575,
+            3.991716501005243
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.9988875,
+          "ci": [
+            3.971398972364832,
+            4.026376027635168
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 18.386456071703403,
+          "ci": [
+            15.378456376109579,
+            21.394455767297227
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.001-256": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 17.502630017955624,
+          "ci": [
+            14.717699120884093,
+            20.287560915027154
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.7456125,
+          "ci": [
+            3.7293640211286387,
+            3.7618609788713613
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.78445,
+          "ci": [
+            3.766005064695184,
+            3.802894935304816
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 17.502630017955624,
+          "ci": [
+            14.717699120884093,
+            20.287560915027154
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-64": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 5.784317457263783,
+          "ci": [
+            4.115889860519191,
+            7.452745054008375
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.9695375,
+          "ci": [
+            3.9406731350266218,
+            3.998401864973378
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 4.00005,
+          "ci": [
+            3.9703758162171976,
+            4.029724183782802
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 5.784317457263783,
+          "ci": [
+            4.115889860519191,
+            7.452745054008375
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      },
+      "0.002-256": {
+        "step": {
+          "n": 8,
+          "mean": 128,
+          "ci": [
+            128.0,
+            128.0
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "retention": {
+          "n": 8,
+          "mean": 5.597381576476301,
+          "ci": [
+            3.890500550710197,
+            7.304262602242405
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "audit_web": {
+          "n": 8,
+          "mean": 3.6960375,
+          "ci": [
+            3.6826092433165813,
+            3.709465756683419
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "web": {
+          "n": 8,
+          "mean": 3.7327125,
+          "ci": [
+            3.718250585064799,
+            3.7471744149352006
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        },
+        "actual_retention": {
+          "n": 8,
+          "mean": 5.597381576476301,
+          "ci": [
+            3.890500550710197,
+            7.304262602242405
+          ],
+          "positive": 8,
+          "negative": 0,
+          "ties": 0
+        }
+      }
+    },
+    "complete_seeds": [
+      401,
+      402,
+      403,
+      404,
+      405,
+      406,
+      407,
+      408
+    ],
+    "retention_long_minus_short": {
+      "n": 8,
+      "mean": 0.8722329005508831,
+      "ci": [
+        -1.6067622001117932,
+        3.3512280012135593
+      ],
+      "positive": 5,
+      "negative": 3,
+      "ties": 0
+    },
+    "retention_window_at_0.0005": {
+      "n": 8,
+      "mean": 3.68746063618791,
+      "ci": [
+        -1.6088803686901318,
+        8.983801641065952
+      ],
+      "positive": 4,
+      "negative": 3,
+      "ties": 1
+    },
+    "retention_window_at_0.001": {
+      "n": 8,
+      "mean": -0.8838260537477785,
+      "ci": [
+        -3.4009257027250133,
+        1.6332735952294566
+      ],
+      "positive": 2,
+      "negative": 4,
+      "ties": 2
+    },
+    "retention_window_at_0.002": {
+      "n": 8,
+      "mean": -0.18693588078748224,
+      "ci": [
+        -1.3229121942821274,
+        0.9490404327071628
+      ],
+      "positive": 2,
+      "negative": 4,
+      "ties": 2
+    },
+    "retention_low_minus_high": {
+      "n": 8,
+      "mean": 50.074986401592184,
+      "ci": [
+        44.33844683826527,
+        55.8115259649191
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "actual_retention_long_minus_short": {
+      "n": 8,
+      "mean": 0.8722329005508831,
+      "ci": [
+        -1.6067622001117932,
+        3.3512280012135593
+      ],
+      "positive": 5,
+      "negative": 3,
+      "ties": 0
+    },
+    "actual_retention_window_at_0.0005": {
+      "n": 8,
+      "mean": 3.68746063618791,
+      "ci": [
+        -1.6088803686901318,
+        8.983801641065952
+      ],
+      "positive": 4,
+      "negative": 3,
+      "ties": 1
+    },
+    "actual_retention_window_at_0.001": {
+      "n": 8,
+      "mean": -0.8838260537477785,
+      "ci": [
+        -3.4009257027250133,
+        1.6332735952294566
+      ],
+      "positive": 2,
+      "negative": 4,
+      "ties": 2
+    },
+    "actual_retention_window_at_0.002": {
+      "n": 8,
+      "mean": -0.18693588078748224,
+      "ci": [
+        -1.3229121942821274,
+        0.9490404327071628
+      ],
+      "positive": 2,
+      "negative": 4,
+      "ties": 2
+    },
+    "actual_retention_low_minus_high": {
+      "n": 8,
+      "mean": 50.074986401592184,
+      "ci": [
+        44.33844683826527,
+        55.8115259649191
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "step_long_minus_short": {
+      "n": 8,
+      "mean": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "step_window_at_0.0005": {
+      "n": 8,
+      "mean": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "step_window_at_0.001": {
+      "n": 8,
+      "mean": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "step_window_at_0.002": {
+      "n": 8,
+      "mean": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "step_low_minus_high": {
+      "n": 8,
+      "mean": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive": 0,
+      "negative": 0,
+      "ties": 8
+    },
+    "audit_web_long_minus_short": {
+      "n": 8,
+      "mean": -0.21589166666666668,
+      "ci": [
+        -0.2444031641742999,
+        -0.18738016915903347
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "audit_web_window_at_0.0005": {
+      "n": 8,
+      "mean": -0.15587500000000004,
+      "ci": [
+        -0.18099499920840878,
+        -0.1307550007915913
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "audit_web_window_at_0.001": {
+      "n": 8,
+      "mean": -0.21830000000000005,
+      "ci": [
+        -0.2471697629648848,
+        -0.1894302370351153
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "audit_web_window_at_0.002": {
+      "n": 8,
+      "mean": -0.27349999999999997,
+      "ci": [
+        -0.30683179722672616,
+        -0.2401682027732738
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "audit_web_low_minus_high": {
+      "n": 8,
+      "mean": 0.06819999999999996,
+      "ci": [
+        0.059695743269570854,
+        0.07670425673042906
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "web_long_minus_short": {
+      "n": 8,
+      "mean": -0.2124541666666666,
+      "ci": [
+        -0.23981632986774382,
+        -0.1850920034655894
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "web_window_at_0.0005": {
+      "n": 8,
+      "mean": -0.1555875,
+      "ci": [
+        -0.1796396111344719,
+        -0.13153538886552807
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "web_window_at_0.001": {
+      "n": 8,
+      "mean": -0.2144375,
+      "ci": [
+        -0.24249322962466893,
+        -0.18638177037533107
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "web_window_at_0.002": {
+      "n": 8,
+      "mean": -0.2673374999999999,
+      "ci": [
+        -0.2982773726043996,
+        -0.23639762739560016
+      ],
+      "positive": 0,
+      "negative": 8,
+      "ties": 0
+    },
+    "web_low_minus_high": {
+      "n": 8,
+      "mean": 0.07175000000000004,
+      "ci": [
+        0.06611409566384814,
+        0.07738590433615193
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    },
+    "audit_range": {
+      "n": 8,
+      "mean": 0.28462499999999996,
+      "ci": [
+        0.25177107204996824,
+        0.3174789279500317
+      ],
+      "positive": 8,
+      "negative": 0,
+      "ties": 0
+    }
+  },
+  "matched_minus_fixed": {
+    "retention_long_minus_short": {
+      "n": 1,
+      "mean": 35.690028785203666,
+      "ci": null,
+      "positive": 1,
+      "negative": 0,
+      "ties": 0
+    },
+    "retention_low_minus_high": {
+      "n": 1,
+      "mean": -24.28463206310851,
+      "ci": null,
+      "positive": 0,
+      "negative": 1,
+      "ties": 0
+    }
+  },
+  "reached_primary": 33,
+  "registered_direction_met": false
+}

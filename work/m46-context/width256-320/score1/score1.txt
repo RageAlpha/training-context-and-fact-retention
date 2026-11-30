@@ -1,0 +1,18 @@
+mean  Score 1 = -0.41434
+  width  R² -0.41434  MAE 7.5126  gain MAE 4.0454
+  condition  R² -0.10801  MAE 6.4379  gain MAE 4.0454
+base  Score 1 = 0.39563
+  width  R² 0.44744  MAE 4.1873  gain MAE 4.0454
+  condition  R² 0.39563  MAE 4.4413  gain MAE 4.0454
+linear  Score 1 = -192.96910
+  width  R² 0.50151  MAE 4.0921  gain MAE 2.8305
+  condition  R² -192.96910  MAE 61.5729  gain MAE 89.4181
+shared_saturation  Score 1 = 0.52258
+  width  R² 0.52258  MAE 4.0438  gain MAE 2.0685
+  condition  R² 0.53651  MAE 4.0613  gain MAE 1.9811
+saturation  Score 1 = -1.94136
+  width  R² 0.54103  MAE 3.9372  gain MAE 1.2553
+  condition  R² -1.94136  MAE 9.6028  gain MAE 4.9786
+fixed_h4  Score 1 = 0.54103
+  width  R² 0.54103  MAE 3.9372  gain MAE 1.2553
+  condition  R² 0.61839  MAE 3.6821  gain MAE 1.0125

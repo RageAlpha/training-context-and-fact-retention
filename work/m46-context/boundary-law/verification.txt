@@ -1,0 +1,5 @@
+Checked every target against the previous scoring implementation and both main R² values against fit/laws.py holdout.
+Matched width test: only people, k=0/4/continuous, both widths, all 8 seeds.
+pooled: {'n': 48, 'r2': -2.04144302337737, 'mae': np.float64(14.060541341361576), 'gain_mae': np.float64(4.260337079995349)}
+192: {'n': 24, 'r2': -4.8213944326806315, 'mae': np.float64(14.060541341361594), 'gain_mae': np.float64(4.330177973002577)}
+384: {'n': 24, 'r2': -31.574267611602743, 'mae': np.float64(14.060541341361557), 'gain_mae': np.float64(4.1904961869881205)}

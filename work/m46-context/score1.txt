@@ -1,0 +1,22 @@
+Historical grouped out-of-fold predictions (128 branches, 24 checkpoints, 8 seed IDs)
+MAE and gain MAE in retention percentage points. Gain MAE excludes split vs itself.
+mean: Score 1 = -2.7876 (worst grouped R²)
+  condition: R² -0.0661, MAE 6.731, gain MAE 4.984
+  width: R² -2.7876, MAE 14.022, gain MAE 4.984
+  condition_and_seed: R² -0.1174, MAE 6.916, gain MAE 4.984
+base: Score 1 = -2.7183 (worst grouped R²)
+  condition: R² 0.4596, MAE 4.605, gain MAE 4.984
+  width: R² -2.7183, MAE 13.869, gain MAE 4.984
+  condition_and_seed: R² 0.3498, MAE 5.086, gain MAE 4.984
+linear: Score 1 = -2.6067 (worst grouped R²)
+  condition: R² 0.3535, MAE 5.095, gain MAE 4.397
+  width: R² -2.6067, MAE 13.654, gain MAE 4.743
+  condition_and_seed: R² 0.2433, MAE 5.518, gain MAE 4.397
+shared_saturation: Score 1 = -2.8376 (worst grouped R²)
+  condition: R² 0.5643, MAE 4.371, gain MAE 1.424
+  width: R² -2.8376, MAE 14.201, gain MAE 4.091
+  condition_and_seed: R² 0.4542, MAE 4.892, gain MAE 1.446
+saturation: Score 1 = -2.8354 (worst grouped R²)
+  condition: R² 0.6352, MAE 3.947, gain MAE 0.724
+  width: R² -2.8354, MAE 14.198, gain MAE 4.075
+  condition_and_seed: R² 0.5063, MAE 4.598, gain MAE 0.804

@@ -1,0 +1,63 @@
+{
+  "git": "e592acf47973c7a573bf4247a4ffc170571f5ff2",
+  "python": "3.11.18 (main, Oct 26 2026, 18:19:35) [GCC 14.3.0]",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA RTX A5000",
+  "code": [
+    {
+      "file": "work/m46-context/town-facts/early/people/env/train.py",
+      "sha256": "3c0c72a3e9b2bb7e375094234f16435d3cefb280cff87bf9b2606d39b3a214e2"
+    },
+    {
+      "file": "work/m46-context/town-facts/early/people/env/model.py",
+      "sha256": "6991733aec582413fffd94ce61e2684514a72a74e117ec88ad04b0be5a8fc564"
+    },
+    {
+      "file": "work/m46-context/town-facts/early/people/env/opt.py",
+      "sha256": "31d9e2bc5ac5d2237c1cdc2f299447534cc304abe5f6564e5895b43b1246e70d"
+    },
+    {
+      "file": "work/m46-context/town-facts/early/people/env/facts.py",
+      "sha256": "590f1d79956a84485463b651d19de988c37c12e1bfd2b65a8c69f636a4c1aa7b"
+    },
+    {
+      "file": "work/m46-context/cumulative-first-layer-swap/run_trial.py",
+      "sha256": "77f0c4bbb050f418c1fdfbf1a7d54f9203fdb5d4dc20f68631e371a93970a790"
+    },
+    {
+      "file": "work/m46-context/first-layer-update-swap/experiment.py",
+      "sha256": "ad5fb2bf50adec5a77141e92de66d4842e417e6f1784163bf71fbe1cf48cd49b"
+    },
+    {
+      "file": "work/m46-context/width384-first4/run.py",
+      "sha256": "6415ab54c0b0febd9b1fcb641d648985d5dc743239315bd2204674d837ca9e25"
+    },
+    {
+      "file": "work/m46-context/residual-positions/stats.py",
+      "sha256": "eb7fa5de8e687f471a84ffb38fadc9d92e23e97f872bed79f74d9258cf3dc02a"
+    },
+    {
+      "file": "fit/prereg.py",
+      "sha256": "62cde40522df06c1d707d4f92dc747d752cee97f25f3a439cd8f41d6c4d97ad9"
+    },
+    {
+      "file": "fit/laws.py",
+      "sha256": "da8166840fb6d11ef5bcf457311eebd4759609d43ddb715a3548310965444cc8"
+    }
+  ],
+  "pools": [
+    {
+      "path": "work/m46-context/fresh-layer-reading/reading-corpus",
+      "train_sha256": "acb588e4a8f6c766b4ac96fe183f2014cf3c420c7c78c1df48b90b37b823ad81",
+      "val_sha256": "1b97df66092206c61df6b1b60ead0d84f577f3cfc025f271e2dcf4d134071759",
+      "tokenizer_sha256": "7d9e610395c7ebf60af5d1295e94bd135a14a52d32fa431a5b33011aeae27a5f"
+    },
+    {
+      "path": "work/m46-context/residual-positions/engine/data/fineweb_v1024",
+      "train_sha256": "1044f7d5dcfc8eb23e2c31a1d6553236ebd4e7d7ae59cc91352bdeebc3560de3",
+      "val_sha256": "1b97df66092206c61df6b1b60ead0d84f577f3cfc025f271e2dcf4d134071759",
+      "tokenizer_sha256": "7d9e610395c7ebf60af5d1295e94bd135a14a52d32fa431a5b33011aeae27a5f"
+    }
+  ]
+}
